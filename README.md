@@ -1,7 +1,7 @@
 # ¡Hola! Soy Anne Suárez
 Desarrolladora con perfil **Full-Stack** (DAM + SMR). Desarrollo soluciones completas conectando backend, frontend y móvil, e integro **IA y desarrollo guiado por especificaciones (SDD)** en mi día a día para escribir código más limpio, rápido y con menos errores.
 
-Idiomas: Idiomas: Español (Nativo) · **Inglés (B2+)**
+Idiomas: Español (Nativo) · **Inglés (B2+)**
 
 ### Tecnologías y Herramientas
 * **Backend & Sistemas**: C# (.NET Web API, Entity Framework Core), Java (Hilos/PSP), Python.
