@@ -16,4 +16,4 @@ Idiomas: Español (Nativo) · **Inglés (B2+)**
 * **[Tamagotchis (Concurrencia en Java)](https://github.com/annessuarez/Tamagotchis):** Simulación multihilo con gestión de estados independientes y sincronización de procesos.
 
 ### Contacto
-* **LinkedIn:** [linkedin.com/in/TU_USUARIO](https://www.linkedin.com/in/annesuarez/)
+* **LinkedIn:** [linkedin.com/in/annesuarez](https://www.linkedin.com/in/annesuarez/)
